@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="560" viewBox="0 0 840 560" role="img" aria-labelledby="title">
+  <title id="title">Douyin Skill Forge 与 BlueMax AI 架构图</title>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6" fill="none" stroke="#507ca5" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="840" height="560" fill="#ffffff"/>
+  <g font-family="PingFang SC, Microsoft YaHei, -apple-system, sans-serif">
+    <text x="32" y="42" font-size="22" font-weight="700" fill="#123458">AI 效率工具与前端产品原型</text>
+    <line x1="32" y1="58" x2="808" y2="58" stroke="#e2e8f0"/>
+
+    <!-- Douyin Skill Forge -->
+    <rect x="32" y="78" width="776" height="222" rx="14" fill="#f3f7fa" stroke="#bdcde0"/>
+    <text x="54" y="110" font-size="18" font-weight="700" fill="#14385c">Douyin Skill Forge · 抖音技能锻造器（个人开源工具）</text>
+
+    <rect x="54" y="130" width="220" height="82" rx="10" fill="#ffffff" stroke="#bdcde0"/>
+    <text x="164" y="158" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14385c">Stage 1 · 增量拉取</text>
+    <text x="164" y="182" text-anchor="middle" font-size="12" fill="#596c82">douyin-open-cli 只读同步</text>
+    <text x="164" y="200" text-anchor="middle" font-size="11.5" fill="#8c8b86">断点续传 · 原始数据本地隔离</text>
+    <path d="M276 171 h26" stroke="#507ca5" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="304" y="130" width="220" height="82" rx="10" fill="#ffffff" stroke="#bdcde0"/>
+    <text x="414" y="158" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14385c">Stage 2 · 筛选与知识库</text>
+    <text x="414" y="182" text-anchor="middle" font-size="12" fill="#596c82">过滤非学习杂项 · 提炼干货</text>
+    <text x="414" y="200" text-anchor="middle" font-size="11.5" fill="#8c8b86">本地看板 + Obsidian Vault</text>
+    <path d="M526 171 h26" stroke="#507ca5" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="554" y="130" width="232" height="82" rx="10" fill="#2e5077"/>
+    <text x="670" y="158" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">Stage 3 · 锻造 Agent Skills</text>
+    <text x="670" y="182" text-anchor="middle" font-size="12" fill="#dce7f5">dy-ui-design / dy-vibe-coding</text>
+    <text x="670" y="200" text-anchor="middle" font-size="11.5" fill="#b8d0ea">增量合并 · 直接驱动 AI 协作</text>
+
+    <text x="54" y="250" font-size="13.5" fill="#425772">· 把碎片化短视频收藏沉淀成 80–150 行轻量化可执行 SKILL.md 规范，直接用于本 3D 个人主页的设计打磨。</text>
+
+    <!-- BlueMax AI -->
+    <rect x="32" y="324" width="776" height="206" rx="14" fill="#fdf2f5" stroke="#e2b4c1"/>
+    <text x="54" y="356" font-size="18" font-weight="700" fill="#7c2f47">BlueMax AI · 大学生情绪支持网页原型（ENT/INF 跨学期项目 · 组长）</text>
+
+    <rect x="54" y="376" width="220" height="72" rx="10" fill="#ffffff" stroke="#e2b4c1"/>
+    <text x="164" y="405" text-anchor="middle" font-size="14.5" font-weight="700" fill="#7c2f47">80 份有效学生问卷</text>
+    <text x="164" y="428" text-anchor="middle" font-size="12" fill="#596c82">提炼低门槛、强隐私核心诉求</text>
+    <path d="M276 412 h26" stroke="#a34f68" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="304" y="376" width="220" height="72" rx="10" fill="#ffffff" stroke="#e2b4c1"/>
+    <text x="414" y="405" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14385c">HTML / CSS / JS 原型</text>
+    <text x="414" y="428" text-anchor="middle" font-size="12" fill="#596c82">情绪自评 · 关键词温和回复</text>
+    <path d="M526 412 h26" stroke="#a34f68" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="554" y="376" width="232" height="72" rx="10" fill="#c97a8e"/>
+    <text x="670" y="405" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">本地优先数据管理</text>
+    <text x="670" y="428" text-anchor="middle" font-size="12" fill="#fff3f6">无账号压力 · 完整交互闭环</text>
+
+    <text x="54" y="486" font-size="13.5" fill="#5e3e4a">· 担任项目组组长，统筹需求分析、原型功能梳理、前端实现与跨学期完整项目报告。</text>
+  </g>
+</svg>

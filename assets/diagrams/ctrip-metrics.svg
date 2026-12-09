@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="460" viewBox="0 0 840 460" role="img" aria-labelledby="title">
+  <title id="title">携程实习核心量化指标与五维度方面情感</title>
+  <rect width="840" height="460" fill="#ffffff"/>
+  <g font-family="PingFang SC, Microsoft YaHei, -apple-system, sans-serif">
+    <text x="32" y="42" font-size="22" font-weight="700" fill="#123458">模型评估指标与五维度方面情感（ABSA）</text>
+    <line x1="32" y1="58" x2="808" y2="58" stroke="#e2e8f0"/>
+
+    <!-- Metric Bars -->
+    <g transform="translate(32, 82)">
+      <text x="0" y="18" font-size="15" font-weight="600" fill="#14385c">核心数据集清洗保留率</text>
+      <rect x="230" y="4" width="460" height="20" rx="10" fill="#eef3f8"/>
+      <rect x="230" y="4" width="455" height="20" rx="10" fill="#2e5077"/>
+      <text x="706" y="19" font-size="15" font-weight="700" fill="#14385c">98.90%+</text>
+
+      <text x="0" y="60" font-size="15" font-weight="600" fill="#14385c">旅游商户人工抽样一致率</text>
+      <rect x="230" y="46" width="460" height="20" rx="10" fill="#eef3f8"/>
+      <rect x="230" y="46" width="439" height="20" rx="10" fill="#4f749c"/>
+      <text x="706" y="61" font-size="15" font-weight="700" fill="#14385c">95.50%</text>
+
+      <text x="0" y="102" font-size="15" font-weight="600" fill="#7c2f47">逻辑回归情感测试准确率</text>
+      <rect x="230" y="88" width="460" height="20" rx="10" fill="#faeef2"/>
+      <rect x="230" y="88" width="397" height="20" rx="10" fill="#c97a8e"/>
+      <text x="706" y="103" font-size="15" font-weight="700" fill="#a34f68">86.28%</text>
+
+      <text x="0" y="144" font-size="15" font-weight="600" fill="#7c2f47">负面评论类别 F1-Score</text>
+      <rect x="230" y="130" width="460" height="20" rx="10" fill="#faeef2"/>
+      <rect x="230" y="130" width="392" height="20" rx="10" fill="#d88fa1"/>
+      <text x="706" y="145" font-size="15" font-weight="700" fill="#a34f68">85.26%</text>
+
+      <text x="0" y="186" font-size="15" font-weight="600" fill="#14385c">整体 Macro-F1（误差优化后）</text>
+      <rect x="230" y="172" width="460" height="20" rx="10" fill="#eef3f8"/>
+      <rect x="230" y="172" width="353" height="20" rx="10" fill="#7fa2c7"/>
+      <text x="706" y="187" font-size="15" font-weight="700" fill="#14385c">76.84%</text>
+    </g>
+
+    <!-- 5-Dimension ABSA Strip -->
+    <text x="32" y="328" font-size="16" font-weight="700" fill="#123458">五维度句子级方面情感（2.4 万抽样评论 → 9.85 万条记录）</text>
+    <g transform="translate(32, 346)">
+      <rect x="0" y="0" width="144" height="76" rx="12" fill="#f3f7fa" stroke="#bdcde0"/>
+      <text x="72" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#14385c">服务</text>
+      <text x="72" y="57" text-anchor="middle" font-size="12.5" fill="#596c82">Service</text>
+
+      <rect x="158" y="0" width="144" height="76" rx="12" fill="#fdf2f5" stroke="#e2b4c1"/>
+      <text x="230" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#7c2f47">环境</text>
+      <text x="230" y="57" text-anchor="middle" font-size="12.5" fill="#8b5a69">Ambience</text>
+
+      <rect x="316" y="0" width="144" height="76" rx="12" fill="#f3f7fa" stroke="#bdcde0"/>
+      <text x="388" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#14385c">位置</text>
+      <text x="388" y="57" text-anchor="middle" font-size="12.5" fill="#596c82">Location</text>
+
+      <rect x="474" y="0" width="144" height="76" rx="12" fill="#fdf2f5" stroke="#e2b4c1"/>
+      <text x="546" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#7c2f47">性价比</text>
+      <text x="546" y="57" text-anchor="middle" font-size="12.5" fill="#8b5a69">Value</text>
+
+      <rect x="632" y="0" width="144" height="76" rx="12" fill="#f3f7fa" stroke="#bdcde0"/>
+      <text x="704" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#14385c">产品</text>
+      <text x="704" y="57" text-anchor="middle" font-size="12.5" fill="#596c82">Product</text>
+    </g>
+  </g>
+</svg>

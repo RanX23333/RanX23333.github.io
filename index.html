@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="description" content="我是许然（Ran Xu），在西浦太仓读数据科学。这里有我的科研、实习、课程项目和一些课余爱好。">
+  <meta name="theme-color" content="#FAF5EA">
+  <link rel="canonical" href="https://ranx23333.github.io/">
+  <meta property="og:title" content="许然 · Ran Xu | 我的小房间">
+  <meta property="og:description" content="我是许然，在西交利物浦大学太仓校区读数据科学与大数据技术，目前大三。点开小房间里的书桌，就能看到我的科研、实习和课程项目。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ranx23333.github.io/">
+  <title>许然 · Ran Xu | 我的小房间</title>
+  <link rel="icon" href="./room-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="modulepreload" href="./vendor/three/build/three.module.js">
+  <link rel="modulepreload" href="./vendor/three/build/three.core.js">
+  <script type="importmap">
+    {"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}
+  </script>
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-room" viewBox="0 0 24 24"><path d="m3 11 9-7 9 7v8l-9 2-9-2zM12 4v17m-9-2 9-5 9 5"/></symbol>
+    <symbol id="icon-desk" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4m-5 0h10"/></symbol>
+    <symbol id="icon-vinyl" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M7 12a5 5 0 0 1 5-5m5 5a5 5 0 0 1-5 5"/></symbol>
+    <symbol id="icon-piano" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 5v9m6-9v9M6 14v5m6-5v5m6-5v5"/></symbol>
+    <symbol id="icon-sport" viewBox="0 0 24 24"><path d="M3 17c3 0 3-3 6-3s3 3 6 3 3-3 6-3M3 21c3 0 3-3 6-3s3 3 6 3 3-3 6-3m-14-8 4-4 4 4m-4-4v6"/><circle cx="17" cy="6" r="2"/></symbol>
+    <symbol id="icon-diorama" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m6 17 5-6 3 4 2-2 2 4z"/><circle cx="16" cy="8" r="1"/></symbol>
+    <symbol id="icon-lamp" viewBox="0 0 24 24"><path d="M6 14 9 4h6l3 10zm6 0v6m-5 0h10"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/><path d="M17 3v4m-2-2h4"/></symbol>
+    <symbol id="icon-back" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M10 7h7v7"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-drag" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="17" rx="5"/><path d="M12 7v3M4 10l-2 2 2 2m16-4 2 2-2 2"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M9 6v12m6-12v12" stroke-width="3"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="icon-sound-on" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7m2.8-9.8a9 9 0 0 1 0 12.6"/></symbol>
+    <symbol id="icon-sound-off" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 6 6m0-6-6 6"/></symbol>
+  </svg>
+  <header class="topbar">
+    <button class="brand" id="home" type="button">
+      <span class="brand-icon"><svg><use href="#icon-room"/></svg></span><span data-i18n="home">我的小房间</span>
+    </button>
+    <div class="preferences">
+      <div class="language" role="group" data-label="language">
+        <button type="button" data-lang="zh" aria-label="简体中文" aria-pressed="true">中</button>
+        <button type="button" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme" id="sound" type="button" aria-label="静音" aria-pressed="false">
+        <svg class="snd-on"><use href="#icon-sound-on"/></svg><svg class="snd-off"><use href="#icon-sound-off"/></svg>
+      </button>
+      <button class="theme" id="theme" type="button" aria-label="切换夜景" aria-pressed="false">
+        <svg class="sun"><use href="#icon-sun"/></svg><svg class="moon"><use href="#icon-moon"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="layout">
+    <div class="stage" id="stage" role="region" data-label="roomLabel">
+      <div class="room-aura" aria-hidden="true"></div>
+      <div class="scene-status" id="scene-status" role="status" data-i18n="loading">正在布置房间…</div>
+      <span class="tooltip" id="tooltip" aria-hidden="true" hidden></span>
+    </div>
+    <section class="identity" aria-labelledby="name">
+      <div class="campus"><span></span><span data-i18n="campus">西交利物浦大学 · 太仓</span></div>
+      <h1 id="name"><span data-i18n="name">许然</span><span class="second-name" data-i18n="secondName">Ran Xu</span></h1>
+      <p data-i18n="degree">数据科学与大数据技术 · 大三</p>
+      <button class="explore" type="button" data-hotspot="desk"><span data-i18n="explore">从书桌开始</span><svg><use href="#icon-arrow"/></svg></button>
+    </section>
+    <div class="scene-hint"><svg><use href="#icon-drag"/></svg><span data-i18n="hint">拖动旋转 · 滚动缩放</span></div>
+    <nav class="dock" data-label="navigation">
+      <button type="button" data-hotspot="desk"><svg><use href="#icon-desk"/></svg><span data-i18n="desk">书桌</span></button>
+      <button type="button" data-hotspot="vinyl"><svg><use href="#icon-vinyl"/></svg><span data-i18n="vinyl">唱机</span></button>
+      <button type="button" data-hotspot="piano"><svg><use href="#icon-piano"/></svg><span data-i18n="piano">钢琴</span></button>
+      <button type="button" data-hotspot="sport"><svg><use href="#icon-sport"/></svg><span data-i18n="sport">运动</span></button>
+      <button type="button" data-hotspot="diorama"><svg><use href="#icon-diorama"/></svg><span data-i18n="diorama">造景</span></button>
+      <button type="button" data-hotspot="lamp"><svg><use href="#icon-lamp"/></svg><span data-i18n="lamp">台灯</span></button>
+    </nav>
+    <aside class="drawer" id="drawer" aria-labelledby="drawer-title" inert>
+      <div class="drawer-top">
+        <div class="drawer-kicker">
+          <span class="drawer-emblem" id="drawer-emblem" aria-hidden="true"></span>
+          <h2 id="drawer-title" tabindex="-1"></h2>
+        </div>
+        <button class="close-btn" id="back" type="button" aria-label="返回房间">
+          <svg><use href="#icon-close"/></svg>
+        </button>
+      </div>
+      <div class="drawer-scroll" id="drawer-scroll">
+        <div id="drawer-content"></div>
+      </div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <noscript><p class="no-js">请启用 JavaScript 查看 3D 房间。<br>Enable JavaScript to view the 3D room.</p></noscript>
+  </main>
+</body>
+</html>

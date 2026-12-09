@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="520" viewBox="0 0 840 520" role="img" aria-labelledby="title">
+  <title id="title">CSI205TC 网络与分布式计算五大实验全景</title>
+  <rect width="840" height="520" fill="#ffffff"/>
+  <g font-family="PingFang SC, Microsoft YaHei, -apple-system, sans-serif">
+    <text x="32" y="42" font-size="22" font-weight="700" fill="#123458">CSI205TC · 网络与分布式计算综合实践全景</text>
+    <line x1="32" y1="58" x2="808" y2="58" stroke="#e2e8f0"/>
+
+    <rect x="32" y="76" width="776" height="74" rx="12" fill="#f3f7fa" stroke="#bdcde0"/>
+    <text x="56" y="106" font-size="17" font-weight="700" fill="#14385c">Q1 · Python Socket TCP / UDP 实时视频流</text>
+    <text x="56" y="132" font-size="14" fill="#425772">自定义 UDP 10 字节分块包头 vs TCP 长度头分帧｜可控抖动丢包实验｜Wireshark 逐包分析重传与乱序</text>
+
+    <rect x="32" y="164" width="776" height="74" rx="12" fill="#fdf2f5" stroke="#e2b4c1"/>
+    <text x="56" y="194" font-size="17" font-weight="700" fill="#7c2f47">Q2 · 3D 等距个人主页与全栈网络协议分析（本站）</text>
+    <text x="56" y="220" font-size="14" fill="#5e3e4a">Three.js 原生静态建模部署至 GitHub Pages｜DNS 解析、ping 延迟、traceroute 路由与 Wireshark TLS 抓包</text>
+
+    <rect x="32" y="252" width="776" height="74" rx="12" fill="#f3f7fa" stroke="#bdcde0"/>
+    <text x="56" y="282" font-size="17" font-weight="700" fill="#14385c">Q3 · 标准 Python 零框架手写 MapReduce</text>
+    <text x="56" y="308" font-size="14" fill="#425772">显式实现 Map → Shuffle / Grouping → Reduce 完整流水线、中间态追踪与自动化单元测试</text>
+
+    <rect x="32" y="340" width="776" height="74" rx="12" fill="#eef4ff" stroke="#bdcde0"/>
+    <text x="56" y="370" font-size="17" font-weight="700" fill="#14385c">Q4 · Hadoop MapReduce vs. Apache Spark 词频基准</text>
+    <text x="56" y="396" font-size="14" fill="#425772">同语料验证 100% 计数一致｜对比磁盘 Shuffle 与内存 DAG 调度机制、实现复杂度与大规模适用性</text>
+
+    <rect x="32" y="428" width="776" height="74" rx="12" fill="#f3f7fa" stroke="#bdcde0"/>
+    <text x="56" y="458" font-size="17" font-weight="700" fill="#14385c">Q5 · Apache Spark MLlib 分布式机器学习流水线</text>
+    <text x="56" y="484" font-size="14" fill="#425772">基于 Spark DataFrame 完成数据探索、清洗预处理、特征工程、模型训练预测与定量评估分析</text>
+  </g>
+</svg>

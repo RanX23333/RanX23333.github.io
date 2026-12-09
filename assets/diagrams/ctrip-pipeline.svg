@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="674" viewBox="0 0 840 674" role="img" aria-labelledby="title">
+  <title id="title">携程旅游商户数据分析与情感建模流程</title>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6" fill="none" stroke="#507ca5" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="840" height="674" fill="#ffffff"/>
+  <g font-family="PingFang SC, Microsoft YaHei, -apple-system, sans-serif">
+    <text x="32" y="44" font-size="24" font-weight="700" fill="#123458">上海携程总部 · 旅游商户多源数据分析流程</text>
+    <text x="808" y="44" text-anchor="end" font-size="14" font-weight="600" fill="#a34f68">Yelp Open Dataset · Python + SQL</text>
+
+    <rect x="32" y="76" width="776" height="86" rx="12" fill="#f3f7fa" stroke="#bdcde0"/>
+    <text x="56" y="108" fill="#14385c" font-size="19" font-weight="600">1. 多源 JSONL 清洗与质量治理</text>
+    <text x="56" y="138" fill="#425772" font-size="15.5">解析 6 类约 1,037 万条记录｜去重、补缺、修复关联断链｜核心表保留率 ≥ 98.90%</text>
+    <path d="M420 163v24" stroke="#507ca5" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="32" y="192" width="776" height="86" rx="12" fill="#eef4ff" stroke="#bdcde0"/>
+    <text x="56" y="224" fill="#14385c" font-size="19" font-weight="600">2. 旅游商户筛选与业务标签核验</text>
+    <text x="56" y="254" fill="#425772" font-size="15.5">结合旅游业态筛选 68,175 家目标商户｜人工抽样分类一致率 95.5%</text>
+    <path d="M420 279v24" stroke="#507ca5" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="32" y="308" width="776" height="86" rx="12" fill="#f3f7fa" stroke="#bdcde0"/>
+    <text x="56" y="340" fill="#14385c" font-size="19" font-weight="600">3. 商户多维特征宽表工程</text>
+    <text x="56" y="370" fill="#425772" font-size="15.5">整合商户、评论、用户、打卡与图片时空特征｜构建 150,243 行 × 149 字段特征宽表</text>
+    <path d="M420 395v24" stroke="#507ca5" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="32" y="424" width="776" height="86" rx="12" fill="#fdf2f5" stroke="#e2b4c1"/>
+    <text x="56" y="456" fill="#7c2f47" font-size="19" font-weight="600">4. 评论情感建模与 539 万批量入库</text>
+    <text x="56" y="486" fill="#5e3e4a" font-size="15.5">30 万弱标签评论 TF-IDF + 逻辑回归（Acc 86.28% / 负面 F1 85.26%）｜539 万评论入库</text>
+    <path d="M420 511v24" stroke="#507ca5" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="32" y="540" width="776" height="86" rx="12" fill="#f3f7fa" stroke="#bdcde0"/>
+    <text x="56" y="572" fill="#14385c" font-size="19" font-weight="600">5. 五维度句子级方面情感（ABSA）与口碑交付</text>
+    <text x="56" y="602" fill="#425772" font-size="15.5">2.4 万分层抽样 → 9.85 万条记录（服务 / 环境 / 位置 / 性价比 / 产品）｜交付词典与报告</text>
+  </g>
+</svg>
